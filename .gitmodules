@@ -1,0 +1,3 @@
+[submodule "external-docker"]
+	path = external-docker
+	url = https://github.com/discover-devops/my-docker.git
